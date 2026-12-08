@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 运行时数据：库、浏览器 profile、日志、备份
+data/
+
+# 前端
+front/node_modules/
+front/dist/
+front/.vite/
+
+# 系统
+.DS_Store
+Thumbs.db
+*.log

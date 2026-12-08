@@ -1,0 +1,9 @@
+Flask>=3.0,<4.0
+APScheduler>=3.10,<4.0
+
+# 简历导入（M6：.docx / .pdf 读成纯文本）
+python-docx>=1.1,<2.0
+pymupdf>=1.24
+
+# 采集层（M1 起启用：必须是 patchright，不是 playwright）
+patchright>=1.64,<2.0
